@@ -47,7 +47,7 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 <p align="center">
   <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/"><img src="assets/v2/card-05-taekwondo.webp" width="400" alt="Taekwondo Academy: management screens" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/v3/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
+  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/v5/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
 </p>
 
 <p align="center">
