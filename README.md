@@ -16,6 +16,8 @@ Most of what I enjoy is the unglamorous part: a layout that holds at 320px and a
 
 I write markup and CSS by hand, add the smallest amount of JavaScript that makes a page work, and reach for a framework when the project earns one. The rest of my time goes to Kali and Ubuntu, which is why I tend to notice what a form does with the data after someone hits send.
 
+Studying cybersecurity at **Delta University for Science and Technology**.
+
 > Measure first, then type, then the least ornament that earns its place.
 
 <br>
