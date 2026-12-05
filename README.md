@@ -25,15 +25,33 @@ I write markup and CSS by hand, add the smallest amount of JavaScript that makes
 </div>
 
 <div align="center">
-  <sub>Front-end only. Every card opens a live demo: static files, no backend, no data.</sub>
+  <sub>Front-end only. Every card opens a live demo on his own account: static HTML and CSS, a little JavaScript, no backend and no data.</sub>
 </div>
 
 <br>
 
 <p align="center">
-  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/card-01-mostakbal.webp" width="420" alt="Mostakbal Watan: course platform landing page" /></a>
+  <a href="https://seifeltanaihy.github.io/aegispentest-demo/"><img src="assets/card-01-aegispentest.webp" width="400" alt="AEGISPENTEST: assessment dashboard" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/card-02-invitation.webp" width="420" alt="Wedding Invitation: one-page digital invitation" /></a>
+  <a href="https://seifeltanaihy.github.io/ips-by-ml-demo/"><img src="assets/card-02-ips.webp" width="400" alt="IPS-by-ML: monitoring console" /></a>
+</p>
+
+<p align="center">
+  <a href="https://seifeltanaihy.github.io/ueba-siem-demo/"><img src="assets/card-03-ueba.webp" width="400" alt="UEBA-SIEM: incident console" /></a>
+  &nbsp;&nbsp;
+  <a href="https://seifeltanaihy.github.io/nursing-room-demo/"><img src="assets/card-04-nursing.webp" width="400" alt="Nursing Room: management screens" /></a>
+</p>
+
+<p align="center">
+  <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/"><img src="assets/card-05-taekwondo.webp" width="400" alt="Taekwondo Academy: management screens" /></a>
+  &nbsp;&nbsp;
+  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
+</p>
+
+<p align="center">
+  <a href="https://seifeltanaihy.github.io/chatbot-demo/"><img src="assets/card-07-chatbot.webp" width="400" alt="Chatbot: chat interface" /></a>
+  &nbsp;&nbsp;
+  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/card-08-mostakbal.webp" width="400" alt="Mostakbal Watan: course platform" /></a>
 </p>
 
 <br>

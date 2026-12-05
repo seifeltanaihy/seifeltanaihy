@@ -22,20 +22,36 @@ CONFIG = {
     "whatsapp": "wa.me/201210626692",
     "role": "FRONT-END DEVELOPER",
     "tagline": "I build interfaces that load fast, read clearly, and feel right under the hand.",
-    "meta": "TWO SELECTED BUILDS \u00b7 FRONT-END \u00b7 CYBERSECURITY",
+    "meta": "EIGHT SELECTED BUILDS \u00b7 FRONT-END \u00b7 CYBERSECURITY",
     "place": "EGYPT \u00b7 REMOTE",
     "photo": "photo.jpg",
 }
 
 PROJECTS = [
-    dict(n="01", img="shot-mostakbal", out="card-01-mostakbal", title="Mostakbal Watan",
-         tag="E-LEARNING UI",
-         desc="Course platform landing page and sign-in screen. Arabic RTL, token-based CSS, no framework.",
-         url="https://seifeltanaihy.github.io/mostakbal-watan-demo/"),
-    dict(n="02", img="shot-invitation", out="card-02-invitation", title="Wedding Invitation",
-         tag="WEB \u00b7 UI",
-         desc="A one-page digital invitation: typographic layout, live countdown, RSVP. Reads well on any phone.",
-         url="https://seifeltanaihy.github.io/wedding-invitation-demo/"),
+    dict(n="01", img="shot-aegispentest", out="card-01-aegispentest", title="AEGISPENTEST",
+         tag="SECURITY UI", url="https://seifeltanaihy.github.io/aegispentest-demo/",
+         desc="Dashboard for a web-security assessment tool: scans, findings and reports."),
+    dict(n="02", img="shot-ips", out="card-02-ips", title="IPS-by-ML",
+         tag="SECURITY UI", url="https://seifeltanaihy.github.io/ips-by-ml-demo/",
+         desc="Live monitoring console for an intrusion-prevention project."),
+    dict(n="03", img="shot-ueba", out="card-03-ueba", title="UEBA-SIEM",
+         tag="SECURITY UI", url="https://seifeltanaihy.github.io/ueba-siem-demo/",
+         desc="Incident console for an insider-threat tool: alerts, risk scores, audit trail."),
+    dict(n="04", img="shot-nursing", out="card-04-nursing", title="Nursing Room",
+         tag="PRODUCT UI", url="https://seifeltanaihy.github.io/nursing-room-demo/",
+         desc="Owner, doctor, patient and admin screens for nursing rooms."),
+    dict(n="05", img="shot-taekwondo", out="card-05-taekwondo", title="Taekwondo Academy",
+         tag="PRODUCT UI", url="https://seifeltanaihy.github.io/taekwondo-academy-demo/",
+         desc="Students, belts, attendance and finance screens for an academy. Arabic RTL."),
+    dict(n="06", img="shot-wedding", out="card-06-wedding", title="Wedding Invitation",
+         tag="WEB · UI", url="https://seifeltanaihy.github.io/wedding-invitation-demo/",
+         desc="A one-page digital invitation: typography, live countdown and RSVP."),
+    dict(n="07", img="shot-chatbot", out="card-07-chatbot", title="Chatbot",
+         tag="AI UI", url="https://seifeltanaihy.github.io/chatbot-demo/",
+         desc="Chat interface for a conversational assistant, built for long threads."),
+    dict(n="08", img="shot-mostakbal", out="card-08-mostakbal", title="Mostakbal Watan",
+         tag="E-LEARNING UI", url="https://seifeltanaihy.github.io/mostakbal-watan-demo/",
+         desc="Course platform landing page and sign-in screen. Arabic RTL, token-based CSS."),
 ]
 
 BG = "#0B0A09"
@@ -142,25 +158,35 @@ def section_header(idx, title, note, out):
 def card(p):
     w, h, s = 760, 610, 1.8
     shot = f"file://{ASSETS / (p['img'] + '.webp')}"
+    url = p["url"].replace("https://", "").rstrip("/")
     body = f"""
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,{SURFACE_2},{SURFACE});
-     border:1px solid {LINE};border-radius:16px"></div>
-<div style="position:absolute;left:24px;top:24px;width:{w-48}px;height:400px;border-radius:10px;
-     background-image:url('{shot}');background-size:cover;background-position:top center;
-     border:1px solid {LINE_2}"></div>
-<div style="position:absolute;left:24px;top:444px;width:{w-48}px;display:flex;justify-content:space-between;
-     font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.2em">
-  <span style="color:{GOLD}">{p['n']}</span>
-  <span style="color:{MUTED}">{p['tag']}</span>
+<div style="position:absolute;inset:0;background:#FBF8F2;border:1px solid #E6DFD0;border-radius:18px"></div>
+<div style="position:absolute;left:22px;top:22px;width:{w-44}px;height:404px;background:#FFFFFF;
+     border:1px solid #E6DFD0;border-radius:12px;overflow:hidden;
+     box-shadow:0 18px 40px rgba(23,20,15,.10)">
+  <div style="height:30px;background:#F2EDE2;border-bottom:1px solid #E6DFD0;display:flex;align-items:center;gap:6px;padding:0 12px">
+    <span style="width:8px;height:8px;border-radius:50%;background:#D8CDBA"></span>
+    <span style="width:8px;height:8px;border-radius:50%;background:#D8CDBA"></span>
+    <span style="width:8px;height:8px;border-radius:50%;background:#D8CDBA"></span>
+    <span style="margin-left:10px;flex:1;height:15px;border-radius:8px;background:#FFFFFF;border:1px solid #E6DFD0;
+          display:flex;align-items:center;padding:0 8px;font-family:'JetBrains Mono',monospace;
+          font-size:8.5px;letter-spacing:.06em;color:#8A8175">{url}</span>
+  </div>
+  <div style="height:372px;background-image:url('{shot}');background-size:cover;background-position:top center"></div>
 </div>
-<div class="serif" style="position:absolute;left:24px;top:466px;width:{w-48}px;font-size:37px;line-height:1.05;
-     letter-spacing:-.01em;color:{INK}">{p['title']}</div>
-<div style="position:absolute;left:24px;top:518px;width:{w-62}px;font-size:13.5px;line-height:1.55;color:{MUTED}">{p['desc']}</div>
-<div style="position:absolute;left:24px;right:24px;bottom:22px;padding-top:14px;border-top:1px solid {LINE_2};
+<div style="position:absolute;left:22px;top:448px;width:{w-44}px;display:flex;justify-content:space-between;
+     font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.2em">
+  <span style="color:#A8792F">{p['n']}</span>
+  <span style="color:#8A8175">{p['tag']}</span>
+</div>
+<div class="serif" style="position:absolute;left:22px;top:470px;width:{w-44}px;font-size:37px;line-height:1.05;
+     letter-spacing:-.01em;color:#17140F">{p['title']}</div>
+<div style="position:absolute;left:22px;top:522px;width:{w-58}px;font-size:13.5px;line-height:1.55;color:#5B5449">{p['desc']}</div>
+<div style="position:absolute;left:22px;right:22px;bottom:20px;padding-top:13px;border-top:1px solid #E6DFD0;
      display:flex;justify-content:space-between;align-items:center;
-     font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:{GOLD}">
+     font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:#A8792F">
   <span>OPEN DEMO &rarr;</span>
-  <span style="width:7px;height:7px;border:1px solid {GOLD};transform:rotate(45deg);display:inline-block"></span>
+  <span style="width:7px;height:7px;border:1px solid #A8792F;transform:rotate(45deg);display:inline-block"></span>
 </div>
 """
     png = BUILD / (p["out"] + ".png")
@@ -169,11 +195,10 @@ def card(p):
     im.save(ASSETS / (p["out"] + ".webp"), "WEBP", quality=88, method=6)
     print("  ->", p["out"] + ".webp", (ASSETS / (p["out"] + ".webp")).stat().st_size, "bytes")
 
-
 if __name__ == "__main__":
     hero()
     section_header("01", "Profile", "WHO / HOW", ASSETS / "sec-01-profile.png")
-    section_header("02", "Selected work", "TWO BUILDS", ASSETS / "sec-02-work.png")
+    section_header("02", "Selected work", "EIGHT BUILDS", ASSETS / "sec-02-work.png")
     section_header("03", "Capabilities", "WHAT I DO", ASSETS / "sec-03-capabilities.png")
     section_header("04", "Contact", "OPEN TO WORK", ASSETS / "sec-04-contact.png")
     for p in PROJECTS:
