@@ -47,13 +47,13 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 <p align="center">
   <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/"><img src="assets/v2/card-05-taekwondo.webp" width="400" alt="Taekwondo Academy: management screens" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/v2/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
+  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/v3/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
 </p>
 
 <p align="center">
   <a href="https://seifeltanaihy.github.io/chatbot-demo/"><img src="assets/v2/card-07-chatbot.webp" width="400" alt="Chatbot: chat interface" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/v2/card-08-mostakbal.webp" width="400" alt="Madar: course platform" /></a>
+  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/v3/card-08-mostakbal.webp" width="400" alt="Madar: course platform" /></a>
 </p>
 
 <br>
