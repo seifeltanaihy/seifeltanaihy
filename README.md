@@ -33,27 +33,27 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 <br>
 
 <p align="center">
-  <a href="https://seifeltanaihy.github.io/aegispentest-demo/"><img src="assets/card-01-aegispentest.webp" width="400" alt="AEGISPENTEST: assessment dashboard" /></a>
+  <a href="https://seifeltanaihy.github.io/aegispentest-demo/"><img src="assets/card-01-aegispentest.webp?v=2" width="400" alt="AEGISPENTEST: assessment dashboard" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/ips-by-ml-demo/"><img src="assets/card-02-ips.webp" width="400" alt="IPS-by-ML: monitoring console" /></a>
+  <a href="https://seifeltanaihy.github.io/ips-by-ml-demo/"><img src="assets/card-02-ips.webp?v=2" width="400" alt="IPS-by-ML: monitoring console" /></a>
 </p>
 
 <p align="center">
-  <a href="https://seifeltanaihy.github.io/ueba-siem-demo/"><img src="assets/card-03-ueba.webp" width="400" alt="UEBA-SIEM: incident console" /></a>
+  <a href="https://seifeltanaihy.github.io/ueba-siem-demo/"><img src="assets/card-03-ueba.webp?v=2" width="400" alt="UEBA-SIEM: incident console" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/nursing-room-demo/"><img src="assets/card-04-nursing.webp" width="400" alt="Nursing Room: management screens" /></a>
+  <a href="https://seifeltanaihy.github.io/nursing-room-demo/"><img src="assets/card-04-nursing.webp?v=2" width="400" alt="Nursing Room: management screens" /></a>
 </p>
 
 <p align="center">
-  <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/"><img src="assets/card-05-taekwondo.webp" width="400" alt="Taekwondo Academy: management screens" /></a>
+  <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/"><img src="assets/card-05-taekwondo.webp?v=2" width="400" alt="Taekwondo Academy: management screens" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/card-06-wedding.webp" width="400" alt="Wedding Invitation: digital invitation" /></a>
+  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/card-06-wedding.webp?v=2" width="400" alt="Wedding Invitation: digital invitation" /></a>
 </p>
 
 <p align="center">
-  <a href="https://seifeltanaihy.github.io/chatbot-demo/"><img src="assets/card-07-chatbot.webp" width="400" alt="Chatbot: chat interface" /></a>
+  <a href="https://seifeltanaihy.github.io/chatbot-demo/"><img src="assets/card-07-chatbot.webp?v=2" width="400" alt="Chatbot: chat interface" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/card-08-mostakbal.webp" width="400" alt="Mostakbal Watan: course platform" /></a>
+  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/card-08-mostakbal.webp?v=2" width="400" alt="Mostakbal Watan: course platform" /></a>
 </p>
 
 <br>
@@ -64,13 +64,10 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 
 <br>
 
-- **Layout**: grid and flexbox systems that hold from 320px to 4K. No layout shift, no sideways scroll.
-- **Type**: scale, rhythm and contrast that make a page easy to scan in a hurry.
-- **Motion**: transitions that explain what just happened. Nothing that decorates for its own sake.
-- **Performance**: right-sized images, minimal JavaScript, a first paint you can feel.
-- **Access**: semantic HTML, keyboard paths, visible focus, reduced motion respected.
-- **Security habits**: input handling, sessions and permissions built the way someone on the other side will test them.
-- **System**: tokens and components that keep the twentieth screen consistent with the first.
+- **Front-end languages**: **JavaScript** (ES6+, DOM and events, `fetch`, JSON, Canvas 2D), **HTML5** (semantic structure, forms, accessible landmarks), **CSS3** (Grid, Flexbox, custom properties, transitions), **JSON** (data-driven screens with no backend behind them).
+- **More front-end**: responsive layout from 320px to 4K, design tokens and component systems, charts on `requestAnimationFrame`, motion that explains the interface, keyboard paths and visible focus, WebP images and minimal JavaScript.
+- **Kali Linux**: Bash shell, Nmap for host and service discovery, Wireshark for packet capture, Burp Suite for request and session testing, Python 3 for small scripts, input handling and sessions.
+- **Ubuntu**: daily work, apt package management, systemd services, SSH and keys, file permissions, cron, Git and GitHub Pages deploys.
 
 <br>
 
