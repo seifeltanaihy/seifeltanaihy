@@ -64,7 +64,7 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 
 <br>
 
-- **Front-end languages**: **JavaScript** (ES6+, DOM and events, `fetch`, JSON, Canvas 2D), **HTML5** (semantic structure, forms, accessible landmarks), **CSS3** (Grid, Flexbox, custom properties, transitions), **JSON** (data-driven screens with no backend behind them).
+- **Front-end languages**: **JavaScript** (ES6+, DOM and events, `fetch`, JSON, Canvas 2D), **HTML5** (semantic structure, forms, accessible landmarks), **CSS3** (Grid, Flexbox, custom properties, transitions), **JSON** (data-driven screens with no backend behind them), **SVG** (inline icons and hand-built graphics), **Markdown** (project docs and READMEs).
 - **More front-end**: responsive layout from 320px to 4K, design tokens and component systems, charts on `requestAnimationFrame`, motion that explains the interface, keyboard paths and visible focus, WebP images and minimal JavaScript.
 - **Kali Linux**: Bash shell, Nmap for host and service discovery, Wireshark for packet capture, Burp Suite for request and session testing, Python 3 for small scripts, input handling and sessions.
 - **Ubuntu**: daily work, apt package management, systemd services, SSH and keys, file permissions, cron, Git and GitHub Pages deploys.
