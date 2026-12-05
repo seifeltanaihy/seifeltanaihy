@@ -53,7 +53,7 @@ Studying cybersecurity at **Delta University for Science and Technology**.
 <p align="center">
   <a href="https://seifeltanaihy.github.io/chatbot-demo/"><img src="assets/v2/card-07-chatbot.webp" width="400" alt="Chatbot: chat interface" /></a>
   &nbsp;&nbsp;
-  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/v2/card-08-mostakbal.webp" width="400" alt="Mostakbal Watan: course platform" /></a>
+  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/v2/card-08-mostakbal.webp" width="400" alt="Madar: course platform" /></a>
 </p>
 
 <br>
