@@ -25,31 +25,15 @@ I write markup and CSS by hand, add the smallest amount of JavaScript that makes
 </div>
 
 <div align="center">
-  <sub>Static demo builds. Every card opens the live demo: no backend, no data.</sub>
+  <sub>Front-end only. Every card opens a live demo: static files, no backend, no data.</sub>
 </div>
 
-<p align="center">
-  <a href="https://ahmedaborashed.github.io/AEGISPENTEST-demo/"><img src="assets/card-01-aegis.webp" width="400" alt="AEGISPENTEST: assessment dashboard" /></a>
-  &nbsp;&nbsp;
-  <a href="https://ahmedaborashed.github.io/IPS-by-ML-demo/"><img src="assets/card-02-ips.webp" width="400" alt="IPS-by-ML: monitoring console" /></a>
-</p>
+<br>
 
 <p align="center">
-  <a href="https://ahmedaborashed.github.io/UEBA-SIEM-demo/"><img src="assets/card-03-ueba.webp" width="400" alt="UEBA-SIEM: incident console" /></a>
+  <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/"><img src="assets/card-01-mostakbal.webp" width="420" alt="Mostakbal Watan: course platform landing page" /></a>
   &nbsp;&nbsp;
-  <a href="https://ahmedaborashed.github.io/Nursing-Room-Project-demo/"><img src="assets/card-04-nursing.webp" width="400" alt="Nursing Room: management screens" /></a>
-</p>
-
-<p align="center">
-  <a href="https://ahmedaborashed.github.io/Taekwondo-Academy-System-demo/"><img src="assets/card-05-taekwondo.webp" width="400" alt="Taekwondo Academy: management screens" /></a>
-  &nbsp;&nbsp;
-  <a href="https://ahmedaborashed.github.io/invitation-wedding/"><img src="assets/card-06-wedding.webp" width="400" alt="Invitation Wedding: digital invitation" /></a>
-</p>
-
-<p align="center">
-  <a href="https://ahmedaborashed.github.io/chatbot-demo/"><img src="assets/card-07-chatbot.webp" width="400" alt="Chatbot: chat interface" /></a>
-  &nbsp;&nbsp;
-  <a href="https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/"><img src="assets/card-08-mostakbal.webp" width="400" alt="Mostakbal Watan: course platform" /></a>
+  <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/"><img src="assets/card-02-invitation.webp" width="420" alt="Wedding Invitation: one-page digital invitation" /></a>
 </p>
 
 <br>
@@ -82,7 +66,10 @@ Open to front-end work: remote, contract or full-time.
 
 <br><br>
 
-<a href="https://github.com/seifeltanaihy"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="mailto:seifeltanaihy22@gmail.com"><b>Email</b></a>
+<a href="https://github.com/seifeltanaihy"><b>GitHub</b></a> &nbsp;·&nbsp;
+<a href="mailto:seifeltanaihy22@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+<a href="https://wa.me/201210626692"><b>WhatsApp</b></a> &nbsp;·&nbsp;
+<a href="https://seifeltanaihy.github.io/CV/"><b>Portfolio</b></a>
 
 <br><br>
 
